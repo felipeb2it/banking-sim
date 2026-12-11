@@ -10,12 +10,12 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 
-	<groupId>com.interstudy</groupId>
-	<artifactId>inter-study</artifactId>
+	<groupId>com.bankingsim</groupId>
+	<artifactId>banking-sim</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>pom</packaging>
-	<name>inter-study</name>
-	<description>Simulação de microserviços bancários: Contas, Pix e Cartão de crédito</description>
+	<name>banking-sim</name>
+	<description>Banking microservices simulation: Accounts, Pix and Credit Card</description>
 
 	<modules>
 		<module>account-service</module>
@@ -39,7 +39,7 @@
 		</dependencies>
 	</dependencyManagement>
 
-	<!-- Dependências comuns a todos os serviços. Cada serviço declara as suas específicas. -->
+	<!-- Dependencies shared by all services. Each service declares its own specific ones. -->
 	<dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>

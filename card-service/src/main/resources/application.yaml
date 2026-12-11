@@ -48,5 +48,5 @@ management:
 
 card:
   invoice:
-    # Fechamento diário das faturas (00:05, horário de Brasília)
+    # Daily invoice closing (00:05, Brasília time)
     closing-cron: "0 5 0 * * *"

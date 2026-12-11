@@ -1,6 +1,6 @@
 logging:
   level:
-    com.interstudy: DEBUG
+    com.bankingsim: DEBUG
     org.hibernate.SQL: DEBUG
 
 management:

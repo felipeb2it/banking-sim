@@ -4,14 +4,14 @@
 	<modelVersion>4.0.0</modelVersion>
 
 	<parent>
-		<groupId>com.interstudy</groupId>
-		<artifactId>inter-study</artifactId>
+		<groupId>com.bankingsim</groupId>
+		<artifactId>banking-sim</artifactId>
 		<version>0.0.1-SNAPSHOT</version>
 	</parent>
 
 	<artifactId>account-service</artifactId>
 	<name>account-service</name>
-	<description>Serviço de contas correntes: saldo e lançamentos de débito/crédito</description>
+	<description>Checking account service: balance and debit/credit entries</description>
 
 	<build>
 		<plugins>
